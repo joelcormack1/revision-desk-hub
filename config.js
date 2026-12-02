@@ -1,0 +1,1 @@
+window.RD_CONFIG = { API_BASE: 'https://yofqeseftmplzfrnqdrf.supabase.co/functions/v1/api', HUB_URL: 'https://joelcormack1.github.io/revision-desk-hub/', ENV_LABEL: 'staging', GOOGLE_API_KEY: 'AIzaSyDhhKXXUjRsAe9lQM1rwF4ow0rGydkhzdU', GOOGLE_APP_ID: '279989635485' };
